@@ -1,0 +1,51 @@
+product_id,name,category,unit_price,stock_quantity,supplier
+1,Smartphone Galaxy S23,Eletrônicos,4500.00,25,Samsung Brasil
+2,Notebook Dell Inspiron,Eletrônicos,3800.50,15,Dell Brasil
+3,Cadeira Gamer Pro,Móveis,1200.00,10,Mobly Ltda
+4,Monitor LG 29 Ultrawide,Eletrônicos,1350.90,20,LG Electronics
+5,Teclado Mecânico RGB,Periféricos,350.00,45,Logitech Brasil
+6,Mouse Gamer 12000 DPI,Periféricos,180.00,60,Razer Tech
+7,Fone de Ouvido Bluetooth,Áudio,299.99,100,Sony Brasil
+8,Mesa de Escritório L,Móveis,850.00,8,Tok&Stok
+9,Impressora HP Laser,Escritório,1100.00,12,HP Inc
+10,Cabo HDMI 2.0 3m,Acessórios,45.00,200,Pix Distribuidora
+11,Webcam Full HD 1080p,Acessórios,250.00,30,Logitech Brasil
+12,SSD 1TB NVMe,Componentes,420.00,55,Kingston
+13,Memória RAM 16GB DDR4,Componentes,310.00,40,Corsair
+14,Placa de Vídeo RTX 3060,Componentes,2100.00,5,Nvidia Brasil
+15,Roteador Wi-Fi 6,Redes,580.00,18,TP-Link
+16,HD Externo 2TB,Armazenamento,450.00,22,Seagate
+17,Kindle Paperwhite,Leitura,699.00,14,Amazon
+18,Smartwatch Series 8,Wearables,3200.00,9,Apple Brasil
+19,Carregador Rápido 20W,Acessórios,120.00,150,Anker Brasil
+20,Mochila para Notebook,Acessórios,190.00,40,Targus
+21,Microfone Condensador,Áudio,550.00,15,HyperX
+22,Caixa de Som Bluetooth,Áudio,450.00,35,JBL Brasil
+23,Processador Intel i7,Componentes,1850.00,12,Intel Brasil
+24,Placa Mãe B550M,Componentes,890.00,20,Asus Brasil
+25,Fonte 650W Gold,Componentes,520.00,25,EVGA
+26,Gabinete Mid Tower,Componentes,380.00,15,Cooler Master
+27,Scanner Profissional,Escritório,1450.00,4,Epson
+28,Protetor Eletrônico,Acessórios,65.00,120,Intelbras
+29,Suporte Articulado Monitor,Móveis,220.00,30,ELG
+30,Tablet Android 10",Eletrônicos,1100.00,18,Lenovo
+31,Caneta Touch Stylus,Acessórios,85.00,90,Baseus
+32,Hub USB-C 7 em 1,Acessórios,180.00,50,Ugreen
+33,Estabilizador 1000VA,Energia,350.00,10,SMS
+34,Nobreak 1500VA,Energia,1200.00,6,APC Brasil
+35,Lampada Inteligente Wi-Fi,Casa Inteligente,75.00,100,Positivo Casa Inteligente
+36,Câmera de Segurança IP,Casa Inteligente,280.00,25,Intelbras
+37,Ar Condicionado 9000 BTUs,Eletrodomésticos,2100.00,7,Midea
+38,Cafeteira Expresso,Eletrodomésticos,450.00,12,Oster
+39,Ventilador de Coluna,Eletrodomésticos,180.00,40,Arno
+40,Fritadeira Air Fryer,Eletrodomésticos,399.00,28,Mondial
+41,Liquidificador 1200W,Eletrodomésticos,250.00,32,Philco
+42,Aspirador de Pó Robô,Eletrodomésticos,1100.00,10,Xiaomi Brasil
+43,Ferro de Passar Vapor,Eletrodomésticos,130.00,50,Black & Decker
+44,Batedeira Planetária,Eletrodomésticos,650.00,8,Britânia
+45,Micro-ondas 30L,Eletrodomésticos,780.00,15,Electrolux
+46,Pilha Recarregável AA,Acessórios,95.00,200,Duracell
+47,Repetidor de Sinal,Redes,120.00,45,D-Link
+48,Cooler para Processador,Componentes,150.00,30,Deepcool
+49,Pasta Térmica 4g,Componentes,45.00,150,Artic Silver
+50,Adaptador Bluetooth USB,Acessórios,35.00,300,CSR Tech
